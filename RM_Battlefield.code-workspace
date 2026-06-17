@@ -1,0 +1,911 @@
+{
+	"folders": [
+		{
+			"name": "RM_Battlefield",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/creeper/app/ue5"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+			"DOTNET_HOST_PATH": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "RM_Battlefield Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"Linux",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Test",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_Battlefield LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_Battlefield LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_Battlefield",
+					"LinuxArm64",
+					"Shipping",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_BattlefieldEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Debug",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_BattlefieldEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"DebugGame",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"RM_BattlefieldEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"label": "RM_BattlefieldEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"RM_BattlefieldEditor",
+					"Linux",
+					"Development",
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/creeper/app/ue5"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch RM_Battlefield (Debug)",
+				"request": "launch",
+				"program": "/home/creeper/workspace/ue5/RM_Battlefield/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "RM_Battlefield Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_Battlefield (DebugGame)",
+				"request": "launch",
+				"program": "/home/creeper/workspace/ue5/RM_Battlefield/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "RM_Battlefield Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_Battlefield (Development)",
+				"request": "launch",
+				"program": "/home/creeper/workspace/ue5/RM_Battlefield/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "RM_Battlefield Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_Battlefield (Test)",
+				"request": "launch",
+				"program": "/home/creeper/workspace/ue5/RM_Battlefield/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "RM_Battlefield Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_Battlefield (Shipping)",
+				"request": "launch",
+				"program": "/home/creeper/workspace/ue5/RM_Battlefield/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "RM_Battlefield Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_BattlefieldEditor (Debug)",
+				"request": "launch",
+				"program": "/home/creeper/app/ue5/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "RM_BattlefieldEditor Linux Debug Build",
+				"args": [
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject"
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_BattlefieldEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/creeper/app/ue5/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "RM_BattlefieldEditor Linux DebugGame Build",
+				"args": [
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject"
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Launch RM_BattlefieldEditor (Development)",
+				"request": "launch",
+				"program": "/home/creeper/app/ue5/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "RM_BattlefieldEditor Linux Development Build",
+				"args": [
+					"/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject"
+				],
+				"cwd": "/home/creeper/app/ue5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/creeper/app/ue5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/RM_Battlefield": "/home/creeper/workspace/ue5/RM_Battlefield",
+					"/UEVFS/Root": "/home/creeper/app/ue5"
+				}
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/creeper/app/ue5/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/creeper/workspace/ue5/RM_Battlefield/RM_Battlefield.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+					"DOTNET_HOST_PATH": "/home/creeper/app/ue5/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/creeper/app/ue5"
+			}
+		]
+	}
+}
