@@ -15,6 +15,6 @@ auto AHikcamera::CaptureOnce() -> void
 	if (auto Component = GetCaptureComponent2D())
 	{
 		Component->CaptureScene();
-		UE_LOG(LogTemp, Log, TEXT("[%02d] capture once"), Index);
+		// UE_LOG(LogTemp, Log, TEXT("[%02d] capture once"), Index);
 	}
 }
